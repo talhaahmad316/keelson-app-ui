@@ -1,0 +1,2 @@
+var e={people:{id:`people`,screen:`Cargo › Sales person, Share internally`,method:`GET`,path:`/api/v1/people`,params:`role (sales | pricing | manager), q, ids (comma-separated)`,response:`{items: [{id, name, email, roles[]}]}: active people of the session company`,sideEffects:`none`,write:!1,source:`ask`,format:`json`,ask:`C-3`,verifiedOn:null}};export{e as t};
+//# sourceMappingURL=endpoints-BAieMPet.js.map

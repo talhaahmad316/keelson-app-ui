@@ -1,0 +1,2 @@
+import{t as e}from"./DocumentRecordScreen-D2bgTcB2.js";import{i as t}from"./ModulesHost-O0GiV5xx.js";import{$r as n}from"./index-BVhi8X-5.js";var r=n(),i=function(){let{id:n}=t.useParams(),i=t.useSearch();return(0,r.jsx)(e,{kind:`quotation`,id:n,tab:i.tab,fromLockedEditor:i.locked!==void 0})};export{i as component};
+//# sourceMappingURL=_id-C6dPAidf.js.map

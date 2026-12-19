@@ -1,0 +1,2 @@
+import{t as e}from"./Stepper-fGGVXrYC.js";import{$r as t}from"./index-BVhi8X-5.js";var n=t(),r=[{label:`Create account`},{label:`Verify email`},{label:`Sign in`}];function i({current:t}){return(0,n.jsx)(`div`,{className:`mb-6 flex justify-center max-[600px]:hidden`,children:(0,n.jsx)(e,{steps:r,current:t,label:`Sign-up steps`})})}export{i as t};
+//# sourceMappingURL=SignUpSteps-Czb0hx4W.js.map

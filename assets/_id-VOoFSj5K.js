@@ -1,0 +1,2 @@
+import{t as e}from"./PriceListsScreen-7SVaXVCx.js";import{a as t}from"./ModulesHost-O0GiV5xx.js";import{$r as n}from"./index-BVhi8X-5.js";var r=n(),i=function(){let{id:n}=t.useParams();return(0,r.jsx)(e,{openId:n})};export{i as component};
+//# sourceMappingURL=_id-VOoFSj5K.js.map

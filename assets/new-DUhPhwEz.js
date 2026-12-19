@@ -1,0 +1,2 @@
+import{n as e}from"./QuotationFormScreens-CKveewEW.js";import{D as t}from"./ModulesHost-O0GiV5xx.js";import{$r as n}from"./index-BVhi8X-5.js";var r=n(),i=function(){let n=t.useSearch(),i=e=>typeof e==`string`&&e?e:void 0;return(0,r.jsx)(e,{mode:n.mode===`sea`?`sea`:`air`,inquiryId:i(n.inquiry),draftId:i(n.draft)})};export{i as component};
+//# sourceMappingURL=new-DUhPhwEz.js.map

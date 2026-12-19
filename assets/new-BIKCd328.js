@@ -1,0 +1,2 @@
+import{t as e}from"./DocumentEditorScreen-d9RS2Q5Z.js";import{_ as t}from"./ModulesHost-O0GiV5xx.js";import{$r as n}from"./index-BVhi8X-5.js";var r=n(),i=function(){let n=t.useSearch();return(0,r.jsx)(e,{kind:`quotation`,customerId:n.customer,duplicateId:n.duplicate})};export{i as component};
+//# sourceMappingURL=new-BIKCd328.js.map

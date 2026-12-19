@@ -1,0 +1,1 @@
+.projects-toolbar{align-items:center;gap:var(--space-8);flex-wrap:wrap;display:flex}.projects-load{gap:var(--space-4);min-width:calc(var(--space-64) * 2);flex-direction:column;display:flex}.projects-day{gap:var(--space-4);min-height:var(--space-64);flex-direction:column;display:flex}

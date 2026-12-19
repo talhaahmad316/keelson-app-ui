@@ -1,0 +1,2 @@
+var e=class extends Error{constructor(){super(`The books sent fewer rows than asked for, so the file would miss some. Nothing was downloaded. Try again, or narrow the filters.`),this.name=`ExportIncompleteError`}};function t(t,n,r,i){if(t>0&&t<n&&r<i)throw new e}export{t as n,e as t};
+//# sourceMappingURL=paging-ChfcwvbT.js.map

@@ -1,0 +1,2 @@
+import{$r as e,pi as t}from"./index-BVhi8X-5.js";t();var n=e();function r({count:e=0,max:t=99,tone:r=`neutral`,size:i=`md`,label:a,className:o=``}){let s=e>t?`${t}+`:String(e);return(0,n.jsx)(`span`,{className:`k-count k-count--${r} ${i===`sm`?`k-count--sm`:``} ${o}`,"aria-label":a?`${e} ${a}`:void 0,children:s})}export{r as t};
+//# sourceMappingURL=CountBadge-DQQtO9Cb.js.map

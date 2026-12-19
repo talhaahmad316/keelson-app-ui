@@ -1,0 +1,2 @@
+import{$r as e}from"./index-BVhi8X-5.js";var t=e();function n({children:e,className:n}){return e==null||e===!1?null:(0,t.jsx)(`div`,{className:n??`kt-region`,children:e})}export{n as t};
+//# sourceMappingURL=slots-Dkr-qQcS.js.map

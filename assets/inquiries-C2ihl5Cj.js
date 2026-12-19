@@ -1,0 +1,2 @@
+import{t as e}from"./InquiryListScreen-9LVfd634.js";import{j as t}from"./ModulesHost-O0GiV5xx.js";import{$r as n}from"./index-BVhi8X-5.js";var r=n(),i=function(){let n=t.useSearch(),i=t.useNavigate();return(0,r.jsx)(e,{search:n,onSearch:e=>void i({search:t=>({entity:t.entity,...e})})})};export{i as component};
+//# sourceMappingURL=inquiries-C2ihl5Cj.js.map

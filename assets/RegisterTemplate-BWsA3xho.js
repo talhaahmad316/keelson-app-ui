@@ -1,0 +1,2 @@
+import{t as e}from"./slots-Dkr-qQcS.js";import{$r as t}from"./index-BVhi8X-5.js";var n=t();function r(t){return(0,n.jsxs)(`div`,{className:`kt-page`,children:[t.header,(0,n.jsx)(e,{children:t.banner}),(0,n.jsx)(e,{children:t.views}),(0,n.jsxs)(`div`,{className:`kt-stack`,children:[t.filters,(0,n.jsx)(e,{children:t.bulk}),(0,n.jsx)(`div`,{className:`kt-register__table`,children:t.table}),(0,n.jsx)(e,{className:`kt-register__footer`,children:t.pagination})]}),t.drawer]})}export{r as t};
+//# sourceMappingURL=RegisterTemplate-BWsA3xho.js.map

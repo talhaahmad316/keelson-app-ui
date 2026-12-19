@@ -1,0 +1,2 @@
+import{t as e}from"./FlagGate-Q-Cf1aVn.js";import{t}from"./DocumentRecordScreen-D2bgTcB2.js";import{l as n}from"./ModulesHost-O0GiV5xx.js";import{$r as r}from"./index-BVhi8X-5.js";var i=r(),a=function(){let{id:r}=n.useParams(),a=n.useSearch();return(0,i.jsx)(e,{flag:`sales.orders`,children:(0,i.jsx)(t,{kind:`order`,id:r,tab:a.tab,fromLockedEditor:a.locked!==void 0})})};export{a as component};
+//# sourceMappingURL=_id-BUl2U7VC.js.map

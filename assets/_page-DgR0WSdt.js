@@ -1,0 +1,2 @@
+import{t as e}from"./SettingsListScreen-B-6iy1PC.js";import{r as t}from"./registry-D_kM9kGx.js";import{t as n}from"./SettingsNotFound-DsiKCgST.js";import{d as r}from"./ModulesHost-O0GiV5xx.js";import{$r as i}from"./index-BVhi8X-5.js";var a=i(),o=function(){let{page:i}=r.useParams(),o=r.useSearch(),s=r.useNavigate(),c=t(`general`,i);return c?(0,a.jsx)(e,{config:c,search:o,onSearch:e=>void s({search:t=>({...t,...e})})},c.slug):(0,a.jsx)(n,{})};export{o as component};
+//# sourceMappingURL=_page-DgR0WSdt.js.map

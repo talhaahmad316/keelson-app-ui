@@ -1,0 +1,2 @@
+import{t as e}from"./SettingsLandingScreen-BoUSjVz8.js";import{$r as t}from"./index-BVhi8X-5.js";var n=t(),r=function(){return(0,n.jsx)(e,{section:`ports`})};export{r as component};
+//# sourceMappingURL=ports-BihsLUXF.js.map

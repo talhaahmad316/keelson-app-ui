@@ -1,0 +1,2 @@
+import{gi as e,pi as t}from"./index-BVhi8X-5.js";import{F as n,I as r,N as i,X as a,Z as o}from"./AuthLayout-DAK-XZ5J.js";var s=e(t(),1);function c(){let{go:e}=a();return(0,s.useCallback)((t=``)=>{e(o.signIn,{email:t||void 0,force:!0}),n()},[e])}function l(){let{go:e}=a(),t=c();return(0,s.useCallback)(()=>{i(r.getState())?e(o.signIn):t()},[e,t])}export{c as n,l as t};
+//# sourceMappingURL=useLeaveSignUp--xKeCMU1.js.map

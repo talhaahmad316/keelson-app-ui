@@ -1,0 +1,2 @@
+import{n as e,r as t,t as n}from"./useListExport-R18EdX2S.js";import{St as r,ti as i,wn as a,yn as o}from"./index-BVhi8X-5.js";var s={xlsx:`Excel`,csv:`CSV`,pdf:`PDF`};function c(c){let l=a(),u=i(e=>e.session?.company.name);return t({...c,company:u,by:l.name},{onExported:t=>{o(`export`,`Exported records`,`${c.title} (${t.rows} rows)`,{after:{Format:s[t.format]}}),r({tone:`success`,title:e(t,c.noun),description:`The export is recorded in the audit log.`})},onOpenFailed:()=>r({tone:`danger`,...n})})}export{c as t};
+//# sourceMappingURL=useAdminExport-8t7WY_pl.js.map

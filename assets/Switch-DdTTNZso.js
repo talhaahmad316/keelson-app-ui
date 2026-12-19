@@ -1,0 +1,2 @@
+import{$r as e,gi as t,pi as n}from"./index-BVhi8X-5.js";var r=t(n(),1),i=e();function a({id:e,label:t,checked:n,defaultChecked:a=!1,onChange:o,disabled:s=!1,className:c=``,...l}){let u=n!==void 0,[d,f]=(0,r.useState)(a),p=u?n:d,m=(0,i.jsx)(`button`,{id:e,type:`button`,role:`switch`,"aria-checked":p,disabled:s,className:`k-switch__track`,onClick:()=>{s||(u||f(!p),o&&o(!p))},...l});return t?(0,i.jsxs)(`label`,{className:`k-switch ${c}`,children:[m,(0,i.jsx)(`span`,{children:t})]}):m}export{a as t};
+//# sourceMappingURL=Switch-DdTTNZso.js.map

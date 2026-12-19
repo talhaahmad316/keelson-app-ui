@@ -1,0 +1,2 @@
+import{Ar as e,St as t,hn as n,qn as r,yn as i}from"./index-BVhi8X-5.js";function a(a){let o=n(),s=a.map(t=>e(o,t)?.name??``);s.length&&(i(`security`,`Sent two-factor reminder`,s.join(`, `)),t({title:s.length===1?`Reminder sent to ${s[0]}.`:`Reminders sent to ${r(s.length,`person`,`people`)}.`,description:`The email links straight to two-factor set-up.`}))}export{a as t};
+//# sourceMappingURL=two-factor-Z8REPI_8.js.map

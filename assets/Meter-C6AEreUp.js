@@ -1,0 +1,2 @@
+import{$r as e,pi as t}from"./index-BVhi8X-5.js";t();var n=e();function r({value:e=0,max:t=100,label:r,valueText:i,decorative:a=!1}){let o=t>0?Math.max(0,Math.min(100,Number(e)/t*100)):0,s=a?{"aria-hidden":`true`}:{role:`meter`,"aria-label":r,"aria-valuemin":0,"aria-valuemax":t,"aria-valuenow":Number(e)||0,"aria-valuetext":i};return(0,n.jsx)(`div`,{className:`k-meter`,...s,children:(0,n.jsx)(`span`,{className:`k-meter__fill`,style:{width:`${o}%`}})})}export{r as t};
+//# sourceMappingURL=Meter-C6AEreUp.js.map

@@ -1,0 +1,1 @@
+.projects-board{min-width:0;position:relative;overflow-x:clip}.projects-health{align-items:center;gap:var(--space-4);display:inline-flex}.projects-row{align-items:flex-end;gap:var(--space-12);flex-wrap:wrap;display:flex}.projects-row>*{flex:1 1 calc(var(--space-64) * 3)}.projects-row>.projects-row__end{flex:none}

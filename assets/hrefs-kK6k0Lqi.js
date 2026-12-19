@@ -1,0 +1,2 @@
+var e=`/sales/quotations`,t=t=>`${e}/${t}`,n=e=>`/sales/orders/${e}`,r=`/sales/products/catalogue`,i=e=>`${r}/${e}`,a=e=>`/crm/companies/${e}`;export{t as a,i,a as n,n as r,e as t};
+//# sourceMappingURL=hrefs-kK6k0Lqi.js.map

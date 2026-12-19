@@ -1,0 +1,2 @@
+import{t as e}from"./InquiryProfileScreen-CdYE07oA.js";import{h as t}from"./ModulesHost-O0GiV5xx.js";import{$r as n}from"./index-BVhi8X-5.js";var r=n(),i=function(){let{id:n}=t.useParams(),{send:i,tab:a}=t.useSearch(),o=t.useNavigate();return(0,r.jsx)(e,{id:n,tab:a??`details`,onTabChange:e=>void o({search:t=>({...t,send:void 0,tab:e===`details`?void 0:e})}),openSend:i===!0,onSendOpened:()=>void o({search:e=>({...e,send:void 0}),replace:!0})},n)};export{i as component};
+//# sourceMappingURL=_id-BCZJw3Hx.js.map

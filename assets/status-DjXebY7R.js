@@ -1,0 +1,2 @@
+var e={draft:{category:`draft`,label:`Draft`},submitted:{category:`waiting`,label:`Submitted`},posted:{category:`done`,label:`Posted`},void:{category:`cancelled`,label:`Void`}},t={draft:{category:`draft`,label:`Draft`},unpaid:{category:`open`,label:`Unpaid`},partiallyPaid:{category:`progress`,label:`Partially paid`},paid:{category:`done`,label:`Paid`},void:{category:`cancelled`,label:`Void`}},n={pending:{category:`waiting`,label:`Pending`},cleared:{category:`done`,label:`Cleared`}};export{t as n,n as r,e as t};
+//# sourceMappingURL=status-DjXebY7R.js.map

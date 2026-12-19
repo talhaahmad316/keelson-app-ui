@@ -1,0 +1,2 @@
+import{gi as e,pi as t}from"./index-BVhi8X-5.js";var n=e(t(),1);function r(e,t){let r=(0,n.useEffectEvent)(t);(0,n.useEffect)(()=>{if(!e)return;r();let t=setInterval(()=>r(),1e3);return()=>clearInterval(t)},[e])}export{r as t};
+//# sourceMappingURL=useTicker-BHSlYw9E.js.map

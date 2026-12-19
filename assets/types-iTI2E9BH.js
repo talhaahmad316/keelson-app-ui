@@ -1,0 +1,2 @@
+var e=[`draft`,`awaiting-approval`,`sent`,`accepted`,`declined`,`expired`,`superseded`],t=[`draft`,`on-hold`,`confirmed`,`in-progress`,`fully-invoiced`,`cancelled`];export{e as n,t};
+//# sourceMappingURL=types-iTI2E9BH.js.map

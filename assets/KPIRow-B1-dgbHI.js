@@ -1,0 +1,2 @@
+import{$r as e,pi as t}from"./index-BVhi8X-5.js";import{t as n}from"./KPITile-D3MBHYuB.js";t();var r=e();function i({items:e,columns:t=4,label:i,children:a}){return(0,r.jsx)(`div`,{className:`k-kpirow`,role:i?`group`:void 0,"aria-label":i,style:{"--k-kpi-cols":t},children:e?e.map((e,t)=>(0,r.jsx)(n,{...e},e.key??e.label??t)):a})}export{i as t};
+//# sourceMappingURL=KPIRow-B1-dgbHI.js.map

@@ -1,0 +1,2 @@
+import{t as e}from"./PriceListsScreen-7SVaXVCx.js";import{$r as t}from"./index-BVhi8X-5.js";var n=t(),r=function(){return(0,n.jsx)(e,{})};export{r as component};
+//# sourceMappingURL=price-lists-zXbptKrb.js.map

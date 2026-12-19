@@ -1,0 +1,2 @@
+import{gi as e,pi as t}from"./index-BVhi8X-5.js";import{w as n}from"./services-CQJxcxJg.js";import{a as r}from"./dates-BYHO3CRK.js";import{p as i}from"./filters-Rp6I9Mz_.js";var a=e(t(),1);function o(){let{entity:e,session:t}=n(),o=r(),s=t?.user?.id??null,c=e?.country??null;return(0,a.useMemo)(()=>({today:o,me:s,week:i(o,c)}),[o,s,c])}export{o as t};
+//# sourceMappingURL=context-3BrSWK5a.js.map

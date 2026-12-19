@@ -1,0 +1,2 @@
+import{t as e}from"./FlagGate-Q-Cf1aVn.js";import{t}from"./DocumentEditorScreen-d9RS2Q5Z.js";import{v as n}from"./ModulesHost-O0GiV5xx.js";import{$r as r}from"./index-BVhi8X-5.js";var i=r(),a=function(){let r=n.useSearch();return(0,i.jsx)(e,{flag:`sales.orders`,children:(0,i.jsx)(t,{kind:`order`,sourceQuotationId:r.fromQuotation})})};export{a as component};
+//# sourceMappingURL=new-DomOZExM.js.map

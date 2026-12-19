@@ -1,0 +1,2 @@
+var e=`http://localhost/keelson-backend/api`.replace(/\/+$/,``);function t(t,n){let r=new Headers(n?.headers);r.has(`Accept`)||r.set(`Accept`,`application/json`);let i=t.replace(/^\/+/,``);return fetch(`${e}/${i}`,{...n,headers:r})}export{t};
+//# sourceMappingURL=api-DhJn3N39.js.map

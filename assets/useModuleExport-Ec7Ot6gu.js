@@ -1,0 +1,2 @@
+import{X as e,w as t}from"./services-CQJxcxJg.js";import{r as n}from"./index-BVhi8X-5.js";import{t as r}from"./paging-ChfcwvbT.js";import{n as i,r as a,t as o}from"./useListExport-R18EdX2S.js";function s(s){let{entity:c,session:l}=t();return a({...s,company:c?.name,by:l?.user?.name},{onExported:e=>n({tone:`success`,title:i(e,s.noun)}),onOpenFailed:()=>n({tone:`danger`,...o}),describeError:t=>{if(t instanceof r)return t.message;let n=e(t);return`${n.title}. ${n.body}`}})}export{s as t};
+//# sourceMappingURL=useModuleExport-Ec7Ot6gu.js.map

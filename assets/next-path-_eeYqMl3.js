@@ -1,0 +1,2 @@
+var e=`/admin`,t=/^\/(admin|hcm|accounts|dashboard|sales|crm|projects|reports|cargo|support|documents)(\/|$)/;function n(n,r=window.location.origin){if(!n||!n.startsWith(`/`)||n.startsWith(`//`)||n.includes(`\\`))return e;try{let i=new URL(n,r);return i.origin!==r||!t.test(i.pathname)?e:i.pathname+i.search+i.hash}catch{return e}}export{n as t};
+//# sourceMappingURL=next-path-_eeYqMl3.js.map

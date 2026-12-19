@@ -1,0 +1,2 @@
+import{t as e}from"./FlagGate-Q-Cf1aVn.js";import{t}from"./DocumentPrintScreen-5w0l9eV0.js";import{s as n}from"./ModulesHost-O0GiV5xx.js";import{$r as r}from"./index-BVhi8X-5.js";var i=r(),a=function(){let{id:r}=n.useParams();return(0,i.jsx)(e,{flag:`sales.orders`,children:(0,i.jsx)(t,{kind:`order`,id:r})})};export{a as component};
+//# sourceMappingURL=print-CBuws9Mj.js.map

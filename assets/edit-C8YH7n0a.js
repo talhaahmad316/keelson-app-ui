@@ -1,0 +1,2 @@
+import{t as e}from"./InquiryFormScreens-BgE24Ney.js";import{m as t}from"./ModulesHost-O0GiV5xx.js";import{$r as n}from"./index-BVhi8X-5.js";var r=n(),i=function(){let{id:n}=t.useParams();return(0,r.jsx)(e,{id:n})};export{i as component};
+//# sourceMappingURL=edit-C8YH7n0a.js.map

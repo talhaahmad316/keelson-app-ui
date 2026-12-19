@@ -1,0 +1,2 @@
+import{$r as e,fn as t}from"./index-BVhi8X-5.js";import{y as n}from"./hooks-CcP3p5zc.js";var r=e(),i={"on-track":`check-circle`,"at-risk":`warning`,"off-track":`warning-octagon`};function a({health:e}){return e?(0,r.jsxs)(`span`,{className:`projects-health`,children:[(0,r.jsx)(t,{name:i[e],fill:!0}),(0,r.jsx)(`span`,{children:n.health[e]})]}):(0,r.jsx)(`span`,{className:`type-caption`,children:n.noHealth})}export{a as t};
+//# sourceMappingURL=HealthLabel-BAsU_poE.js.map

@@ -1,0 +1,2 @@
+import{$r as e,gi as t,pi as n}from"./index-BVhi8X-5.js";import{t as r}from"./QuotationListScreen-DNyXEbuQ.js";import{O as i}from"./ModulesHost-O0GiV5xx.js";var a=t(n()),o=e(),s=function(){let e=i.useSearch(),t=i.useNavigate(),n=(0,a.useCallback)((e,n)=>void t({search:t=>({entity:t.entity,...e}),replace:n?.replace}),[t]);return(0,o.jsx)(r,{raw:e,onSearch:n})};export{s as component};
+//# sourceMappingURL=quotations-BMfoHGqm.js.map

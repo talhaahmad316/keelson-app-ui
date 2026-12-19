@@ -1,0 +1,2 @@
+import{t as e}from"./StatusOverlay-BoglFhLI.js";import{t}from"./dates-LTzxyX58.js";import{v as n}from"./services-CQJxcxJg.js";import{i as r}from"./common-773wq8V5.js";import{$r as i}from"./index-BVhi8X-5.js";var a=i();function o({value:i}){return i?t(i.slice(0,10)).valid?(0,a.jsx)(a.Fragment,{children:n(i)}):(0,a.jsxs)(`span`,{children:[i,` `,(0,a.jsx)(e,{type:`at-risk`,label:r.invalidDate})]}):null}export{o as t};
+//# sourceMappingURL=DateText-xVIKJ5SA.js.map

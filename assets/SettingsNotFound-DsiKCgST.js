@@ -1,0 +1,2 @@
+import{$r as e,$t as t,an as n}from"./index-BVhi8X-5.js";import{n as r}from"./navigation-EbJrDl0p.js";import{t as i}from"./settings-kJHIaC97.js";var a=e();function o(){let e=r();return(0,a.jsxs)(`div`,{className:`app-page`,children:[(0,a.jsx)(t,{title:i.settings}),(0,a.jsx)(n,{type:`no-results`,title:i.notFoundTitle,headingLevel:2,primaryAction:{label:i.openGeneral,icon:`gear-six`,onClick:()=>e(`/cargo/settings/general`)},children:i.notFoundBody})]})}export{o as t};
+//# sourceMappingURL=SettingsNotFound-DsiKCgST.js.map

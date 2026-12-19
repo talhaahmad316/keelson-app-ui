@@ -1,0 +1,2 @@
+import{a as e,c as t,i as n,l as r}from"./dates-LTzxyX58.js";var i=()=>r(new Date),a=()=>t(i()),o=t=>e(t?.country,t?.fiscalYearStartMonth),s=e=>n(i(),o(e));function c(e,t){let[n,r]=e.split(`-`).map(Number),i=n*12+(r-1)-t,a=Math.floor(i/12),o=i%12+1;return`${String(a).padStart(4,`0`)}-${String(o).padStart(2,`0`)}-01`}export{i as a,a as i,c as n,s as r,o as t};
+//# sourceMappingURL=dates-BYHO3CRK.js.map

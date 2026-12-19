@@ -1,0 +1,2 @@
+import{$r as e,gi as t,h as n,pi as r}from"./index-BVhi8X-5.js";import{t as i}from"./SettingsForm-DQIKa9W4.js";var a=t(r(),1),o=e();function s(){let[e,t]=(0,a.useState)({});return(0,o.jsxs)(o.Fragment,{children:[(0,o.jsx)(n,{page:`sign-in`,context:`Applies to every company`}),(0,o.jsx)(i,{page:`sign-in`,draft:e,onDraftChange:t})]})}export{s as default};
+//# sourceMappingURL=SignInSettingsScreen-DdNXlNti.js.map

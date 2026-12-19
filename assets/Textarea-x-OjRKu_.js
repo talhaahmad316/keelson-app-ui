@@ -1,0 +1,2 @@
+import{$r as e,pi as t}from"./index-BVhi8X-5.js";t();var n=e();function r({id:e,value:t,defaultValue:r,onChange:i,placeholder:a,rows:o=3,invalid:s=!1,readOnly:c=!1,disabled:l=!1,className:u=``,...d}){return(0,n.jsx)(`textarea`,{id:e,className:`k-textarea ${u}`,value:t,defaultValue:r,onChange:i,placeholder:a,rows:o,readOnly:c,disabled:l,"aria-invalid":s||void 0,...d})}export{r as t};
+//# sourceMappingURL=Textarea-x-OjRKu_.js.map

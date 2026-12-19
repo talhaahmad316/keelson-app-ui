@@ -1,0 +1,2 @@
+import{r as e,t}from"./dates-LTzxyX58.js";import{a as n}from"./dates-BYHO3CRK.js";function r(r,i=n()){if(r.status!==`sent`||!r.validUntil||!t(r.validUntil).valid)return null;let a=e(i,r.validUntil);return a>=0&&a<=7?a:null}export{r as t};
+//# sourceMappingURL=expiry-CcVtRwvn.js.map

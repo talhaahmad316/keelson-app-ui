@@ -1,0 +1,2 @@
+import{t as e}from"./QuotationFormScreens-CKveewEW.js";import{f as t}from"./ModulesHost-O0GiV5xx.js";import{$r as n}from"./index-BVhi8X-5.js";var r=n(),i=function(){let{quotationId:n}=t.useParams();return(0,r.jsx)(e,{id:n},n)};export{i as component};
+//# sourceMappingURL=edit-BYLv-2Nq.js.map

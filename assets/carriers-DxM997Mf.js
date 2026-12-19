@@ -1,0 +1,2 @@
+import{t as e}from"./SettingsListScreen-B-6iy1PC.js";import{r as t}from"./registry-D_kM9kGx.js";import{t as n}from"./SettingsNotFound-DsiKCgST.js";import{w as r}from"./ModulesHost-O0GiV5xx.js";import{$r as i}from"./index-BVhi8X-5.js";var a=i(),o=function(){let i=r.useSearch(),o=r.useNavigate(),s=t(`carriers`,`carriers`);return s?(0,a.jsx)(e,{config:s,search:i,onSearch:e=>void o({search:t=>({...t,...e})})}):(0,a.jsx)(n,{})};export{o as component};
+//# sourceMappingURL=carriers-DxM997Mf.js.map

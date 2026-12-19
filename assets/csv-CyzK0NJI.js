@@ -1,0 +1,5 @@
+function e(e){let t=e==null?``:String(e),n=/^[=+\-@\t\r]/.test(t)&&!/^-?\d+(\.\d+)?$/.test(t)?`'${t}`:t;return/[",\r\n]/.test(n)?`"${n.replace(/"/g,`""`)}"`:n}function t(t,n){return[t,...n].map(t=>t.map(e).join(`,`)).join(`\r
+`)}function n(e,n,r){let i=new Blob([`﻿`,t(n,r)],{type:`text/csv;charset=utf-8`}),a=URL.createObjectURL(i),o=document.createElement(`a`);o.href=a,o.download=e.endsWith(`.csv`)?e:`${e}.csv`,document.body.appendChild(o),o.click(),o.remove(),URL.revokeObjectURL(a)}function r(e){let t=[],n=[],r=``,i=!1,a=+(e.charCodeAt(0)===65279),o=()=>{n.push(r),r=``},s=()=>{o(),t.push(n),n=[]};for(;a<e.length;a+=1){let t=e[a];i?t===`"`?e[a+1]===`"`?(r+=`"`,a+=1):i=!1:r+=t:t===`"`&&r===``?i=!0:t===`,`?o():t===`\r`||t===`
+`?(t===`\r`&&e[a+1]===`
+`&&(a+=1),s()):r+=t}return(r!==``||n.length>0||i)&&s(),t}function i(e){let t=(e??``).trim();return/^'[=+\-@\t\r]/.test(t)?t.slice(1):t}export{t as i,i as n,r,n as t};
+//# sourceMappingURL=csv-CyzK0NJI.js.map

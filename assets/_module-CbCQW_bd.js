@@ -1,0 +1,2 @@
+import{t as e}from"./ModuleUnavailable-BZIJ_wGJ.js";import{V as t}from"./ModulesHost-O0GiV5xx.js";import{$r as n}from"./index-BVhi8X-5.js";var r=n(),i=function(){let{module:n}=t.useParams();return(0,r.jsx)(e,{module:n})};export{i as component};
+//# sourceMappingURL=_module-CbCQW_bd.js.map

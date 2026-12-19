@@ -1,0 +1,2 @@
+import{$r as e,pi as t}from"./index-BVhi8X-5.js";t();var n=e();function r({size:e=16,label:t=`Loading`}){return(0,n.jsx)(`span`,{className:`k-spinner ${e===16?``:`k-spinner--${e}`}`,role:`status`,"aria-label":t})}export{r as t};
+//# sourceMappingURL=Spinner-DQEoFfGS.js.map

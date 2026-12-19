@@ -1,0 +1,2 @@
+import{n as e}from"./InquiryFormScreens-BgE24Ney.js";import{A as t}from"./ModulesHost-O0GiV5xx.js";import{$r as n}from"./index-BVhi8X-5.js";var r=n(),i=function(){let{draft:n}=t.useSearch();return(0,r.jsx)(e,{mode:`air`,draftId:n})};export{i as component};
+//# sourceMappingURL=new-air-C1L7yAJT.js.map

@@ -1,0 +1,2 @@
+import{At as e,Gt as t,Rt as n,Ut as r}from"./services-CQJxcxJg.js";import{t as i}from"./endpoints-BAieMPet.js";var a=r({id:t(),name:t(),email:t().nullable(),roles:n(t())}),o=r({items:n(a)});Object.assign(e,i);function s(e){let{transport:t,entitySession:n}=e;function r(e,r={},i){return n.run(e,async()=>(await t.request({endpoint:`people`,query:{role:r.role,q:r.q?.trim()||void 0,ids:r.ids?.length?r.ids.join(`,`):void 0},schema:o,signal:i})).items)}return{search:r}}export{s as createPeopleApi};
+//# sourceMappingURL=api-vCJ6mnHf.js.map

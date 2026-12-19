@@ -1,0 +1,2 @@
+import{$r as e,Dt as t,gi as n,pi as r}from"./index-BVhi8X-5.js";import{O as i,w as a}from"./services-CQJxcxJg.js";import{t as o}from"./ModuleUnavailable-BZIJ_wGJ.js";import{n as s,r as c}from"./permissions-BGG-XuKi.js";var l=n(r(),1),u=e();function d(){let e=s(),n=c(),{entityId:r}=a(),d=n.data;return(0,l.useEffect)(()=>{if(d)return t({permissions:{module:`cargo`,entityId:r,keys:d}}),()=>t({permissions:null})},[d,r]),e?(0,u.jsx)(i,{}):(0,u.jsx)(o,{module:`cargo`})}var f=d;export{f as component};
+//# sourceMappingURL=route-C-megmLO.js.map

@@ -1,0 +1,2 @@
+import{ti as e}from"./index-BVhi8X-5.js";function t(e){let t=Date.parse(e.issuedAt);return{token:e.token,modules:e.modules,user:{name:e.user.name,email:e.user.email,role:e.user.role},company:{name:e.company.name},remember:e.remember,issuedAt:Number.isNaN(t)?Date.now():t,...e.mustChangePassword?{mustChangePassword:!0}:{}}}function n(n){e.getState().setSession(t(n))}export{n as t};
+//# sourceMappingURL=app-session-BiLfeVj2.js.map

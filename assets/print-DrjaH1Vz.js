@@ -1,0 +1,2 @@
+import{t as e}from"./DocumentPrintScreen-5w0l9eV0.js";import{n as t}from"./ModulesHost-O0GiV5xx.js";import{$r as n}from"./index-BVhi8X-5.js";var r=n(),i=function(){let{id:n}=t.useParams();return(0,r.jsx)(e,{kind:`quotation`,id:n})};export{i as component};
+//# sourceMappingURL=print-DrjaH1Vz.js.map

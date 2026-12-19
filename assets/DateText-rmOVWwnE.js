@@ -1,0 +1,2 @@
+import{t as e}from"./StatusOverlay-BoglFhLI.js";import{t}from"./dates-LTzxyX58.js";import{$r as n,Qt as r}from"./index-BVhi8X-5.js";import{v as i}from"./services-CQJxcxJg.js";var a=n();function o({value:n}){return n?t(n.slice(0,10)).valid?(0,a.jsx)(a.Fragment,{children:i(n)}):(0,a.jsxs)(`span`,{children:[n,` `,(0,a.jsx)(e,{type:`at-risk`,label:r.formats.invalidDate})]}):null}export{o as t};
+//# sourceMappingURL=DateText-rmOVWwnE.js.map
